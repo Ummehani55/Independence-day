@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    scroll-behavior: smooth;
+}
+body{
+    background-color: rgba(0, 43, 0, 0.205);
+}
+.span{
+    color: rgb(5, 94, 5);
+}
+
+/* cards */
+.card{
+    transition: tranform 0.3s ease !important;
+    box-shadow: 0.3s ease !important;
+}
+.card:hover{
+    transform: translateY(-10px) !important;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3) !important;
+}
+.card-body h2{
+    font-size: 1em;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+/* marquee */
+marquee{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+}
+
+
+
+
+
+
+
+@media (max-width: 343px){
+    nav{
+        display: flex;
+        width: 100%;
+    }
+    
+}
